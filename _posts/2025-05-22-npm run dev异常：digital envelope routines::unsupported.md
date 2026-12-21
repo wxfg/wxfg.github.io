@@ -3,7 +3,7 @@ title: npm run dev异常：digital envelope routines::unsupported
 date: 2025-05-22+0800
 categories: [web]
 tags: [node,npm,webpack]
-description: 
+description: Node.js 17+ 升级到 OpenSSL 3 导致 webpack 报错 0308010C，通过 NODE_OPTIONS=--openssl-legacy-provider 解决
 ---
 
 #### 问题

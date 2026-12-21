@@ -3,7 +3,7 @@ title: java获取mysql datetime类型值时差问题
 date: 2025-06-06+0800
 categories: [java]
 tags: [java,mysql,时区]
-description: 
+description: JVM 与 MySQL 时区不一致导致 datetime 读写出现时差，通过 -Duser.timezone 和 JDBC serverTimezone 统一时区
 ---
 
 #### 基础

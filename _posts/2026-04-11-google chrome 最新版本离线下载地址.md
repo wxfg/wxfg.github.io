@@ -3,7 +3,7 @@ title: google chrome 离线下载地址
 date: 2026-04-11+0800
 categories: [软件,下载]
 tags: [software]
-description: 
+description: Google Chrome 最新版在 Mac、Linux（deb/rpm）和 Windows（x86/x64/ARM64）上的离线安装包下载地址
 ---
 
 ## Mac
